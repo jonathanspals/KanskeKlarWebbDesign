@@ -1,0 +1,26 @@
+/* A debug class, used to separate components graphically during development */
+/* projektets stil mapp */
+
+/* .card .card-image för att ändra en del med id innuti en större del*/ 
+/* id heter istället classname*/ 
+
+.box1{
+    background-color: lightgrey;
+    box-shadow: 3px 3px 1px;
+    max-width: 390px;
+    margin: 10px; 
+    border-style:solid;
+    padding: 10px;
+}
+.debug{
+    background-color: lightgrey;
+    box-shadow: 3px 3px 1px;
+    max-width: 390px;
+    margin: 9px; 
+    border-style:solid;
+    padding: 10px;
+    
+}
+.alignRight {
+    text-align: right;
+  }

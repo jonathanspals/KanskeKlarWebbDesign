@@ -1,0 +1,10 @@
+.box1{
+    background-color: green;
+    box-shadow: 3px 3px 1px;
+    max-width: 300px;
+}
+.box2{
+    background-color: grey;
+    box-shadow: 3px 3px 1px;
+    max-width: 300px;
+}
